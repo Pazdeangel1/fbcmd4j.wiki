@@ -1,6 +1,7 @@
 Welcome to the fbcmd4j wiki!
 Es ta aplicación sirve para entrar a la pagina de facebook, para obtener el estado así como publicar el estado y el link. 
 http://s2.subirimagenes.com/privadas/previo/thump_2436310diagrama.jpg
+![diagrama](http://s2.subirimagenes.com/privadas/previo/thump_2436310diagrama.jpg)
 
 Guías: pasos para configurar, ejecutar el programa, y crear un JAR ejecutable desde el código almacenado en el repositorio.
 
